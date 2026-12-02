@@ -1,0 +1,10 @@
+/build/
+/out/
+/services.conf
+/services-tailscale.conf
+*.dpapi
+*.pfx
+*.key
+.env
+.env.*
+*.log
